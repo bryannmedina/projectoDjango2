@@ -1,0 +1,10 @@
+{% extends "todo/layout.html" %}
+
+{% block content  %}
+  <h1>Nueva tarea</h1>
+  <form method="POST">
+    {% csrf_token %}
+    {{ form }}
+    <button type="submit">Agregar Tarea</button>
+  </form>
+{% endblock %}
